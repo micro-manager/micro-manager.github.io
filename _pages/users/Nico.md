@@ -16,3 +16,6 @@ and then joined the laboratory of Ron Vale at the University of
 California San Francisco where he combines his interest in computer
 programming and microscopy in various projects including the Open Source
 software Micro-Manager.
+
+He was Co-Director of the light microscopy core at Altos Labs form 2022-2024, then became director of the Center for Advanced Light Microscopy (CALM) at UCSF.  
+Many of the microscopes at the CALM are operated with Micro-Manager.
