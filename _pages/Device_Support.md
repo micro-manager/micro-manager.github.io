@@ -23,6 +23,9 @@ experiences. The information here will refer to the [most recent
 Micro-Manager
 release](Download_Micro-Manager_Latest_Release).
 
+Looking for a complete microscope system that arrives installed and
+configured with Micro-Manager? See [System Integrators](System_Integrators).
+
 ## Motorized Microscopes
 
 -   [LeicaDMI](LeicaDMI) - Leica DMI and DM microscopes
@@ -477,7 +480,7 @@ release](Download_Micro-Manager_Latest_Release).
 -   [Yokogawa](Yokogawa) - Yokogawa CSU22
 -   Yokogawa [CSUW1](Yokogawa_CSUW1) - Yokogawa CSUW1
 -   Yokogawa [CSUX](Yokogawa_CSUX) - Yokogawa CSUX
--   [XLight](XLight) - CrestOptics X-Light spinning disc
+-   [XLight](XLight) - CrestOptics X-Light and CICERO spinning disc
     confocal system
 -   The [HSi-300 Hyperspectral
     Imager](http://goochandhousego.com/product/hsi-300-hyperspectral-imaging-system/)

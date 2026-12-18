@@ -10,6 +10,10 @@ The following system integrators (companies that will install,
 configure, and support microscope systems) will deliver complete systems
 equipped with Micro-Manager:
 
+-   [Coastal Microscopes](https://coastalmicroscopes.com) USA: new and
+    refurbished research microscopes and CrestOptics spinning disk
+    confocals, delivered installed, configured, and supported with
+    Micro-Manager
 -   [Solamere](http://solameretech.com) USA
 -   [Live Cell Solutions](mailto:info@livcellsol.com) USA
 -   [Veroptics](https://www.veroptics.com/) USA

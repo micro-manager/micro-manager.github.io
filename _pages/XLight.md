@@ -19,7 +19,7 @@ layout: page
 </td>
 <td markdown="1">
 
-Controls CrestOptics X-Light spinning disc confocal unit
+Controls CrestOptics X-Light spinning disc confocal units. The XLightV3 adapter also controls the CrestOptics CICERO spinning disc.
 
 </td>
 </tr>

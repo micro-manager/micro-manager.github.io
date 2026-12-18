@@ -64,6 +64,7 @@ layout: home
     <li><a href="/Download_Micro-Manager_Latest_Release" class="button solid icon"><span class="fas fa-download"></span> Download</a></li>
     <li><a href="/Micro-Manager_User's_Guide" class="button icon solid fas fa-cogs">Learn</a></li>
     <li><a href="/Device_Support" class="button icon solid"><span class="fas fa-wrench"></span> Devices</a></li>
+    <li><a href="/System_Integrators" class="button icon solid"><span class="fas fa-microscope"></span> Get a System</a></li>
     <li><a href="/Script_Panel_GUI" class="button icon solid"><span class="fas fa-industry"></span> Automate</a></li>
     <li><a href="/Micro-Manager_Programming_Guide" class="button icon solid"> <span class="fas fa-terminal"></span> Develop</a></li>
   </ul>
