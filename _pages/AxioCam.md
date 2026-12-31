@@ -9,6 +9,9 @@ layout: page
 
 ## Zeiss AxioCam MR/HR Adapter
 
+For the newer USB 3.0 Axiocam cameras (Axiocam 305, 503, 506, 705, 712),
+see the [AxioCamNew](AxioCamNew) adapter.
+
 <table>
 <tr>
 <td markdown="1">

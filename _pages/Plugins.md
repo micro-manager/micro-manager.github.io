@@ -14,6 +14,7 @@ applications in microscopy:
   - [ASI Gamepad Plugin](ASI_Gamepad_Plugin)
   - [AssembleData](AssembleData)
   - [AutoLase](AutoLase)
+  - [ClearVolume](ClearVolume)
   - [DLLAutoReloader](DLLAutoReloader)
   - [EMU](EMU)
   - [Flat-Field Correction](Flat-Field_Correction)
