@@ -64,6 +64,8 @@ configured with Micro-Manager? See [System Integrators](System_Integrators).
 -   [Apogee](Apogee) - Apogee cameras
 -   [AxioCam](AxioCam) - Zeiss AxioCam medium resolution and
     high resolution models (Windows)
+-   [AxioCamNew](AxioCamNew) - Zeiss Axiocam USB 3.0 cameras
+    (Axiocam 305, 503, 506, 705, 712; Windows)
 -   [BaslerPylon](BaslerPylon) - All Basler cameras that
     are supported by pylon SDK
 -   [BaumerOptronic](BaumerOptronic) - Leica DFC camera
