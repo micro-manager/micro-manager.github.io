@@ -34,6 +34,8 @@ applications in microscopy:
 -   [Photon Transfer Curve
     Assistant](Photon_Transfer_Curve_Assistant)
 -   [Projector](Projector_Plugin)
+-   [Quantitative Phase (QPI)](QPI) : Phase images from
+    brightfield z-stacks.
 -   [Slide Explorer](Slide_Explorer_Plugin)
 -   [SplitView](SplitView)
 -   Live Tracking
