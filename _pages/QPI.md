@@ -139,7 +139,7 @@ the image size change.
 | Apodization roll-off | 0 to 1. Try 0.25 when the result shows a checkerboard pattern at the scale of the pixels. |
 | Invert phase contrast | Check when dense structures appear darker than the background. |
 | Channel | The brightfield channel. With "(all channels)", every channel of the acquisition is reconstructed. |
-| Use GPU (CUDA) | Reconstructs on an NVIDIA graphics card, which is faster. Only available on computers with such a card. When the GPU can not be used or fails, the plugin continues on the CPU. |
+| Use GPU (CUDA) | Reconstructs on an NVIDIA graphics card, which is faster. Only available on computers with such a card. When the GPU can not be used or fails, the plugin continues on the CPU. See [Reconstruction on the GPU](#reconstruction-on-the-gpu). |
 
 ### Output
 
@@ -162,6 +162,8 @@ setting and press Process again.
 To process existing data without adding the plugin to the processing
 pipeline, open the same dialog with Plugins ▶ Analysis ▶ Quantitative Phase
 (QPI).
+
+The Help button opens this page.
 
 ## Finding the settings
 
@@ -218,6 +220,37 @@ memory (Edit ▶ Options ▶ Memory & Threads in the ImageJ window).
 
 When the reconstruction can not keep up with the camera, the acquisition is
 slowed down rather than running out of memory.
+
+### Reconstruction on the GPU
+
+With Use GPU (CUDA) checked, phase is reconstructed on an NVIDIA graphics
+card. This needs nothing but the NVIDIA driver, and is several times faster
+than the CPU, in particular in 3D mode. The transfer function is still
+computed on the CPU, once for every change of settings or image size.
+
+It will be faster still (typically 10 to 35%, more for unusual image sizes)
+with NVIDIA's FFT library cuFFT. cuFFT does not come with the NVIDIA driver:
+it is part of the free NVIDIA CUDA Toolkit. The plugin explains this once,
+when the GPU is selected on a computer without cuFFT. To install it:
+
+1.  Type `nvidia-smi` in a Command Prompt. The "CUDA Version" in the top line
+    is the newest toolkit version that the NVIDIA driver of the computer
+    supports (update the driver if it is lower than 11).
+2.  Download the CUDA Toolkit, version 11, 12 or 13, but not newer than the
+    version of step 1, from <https://developer.nvidia.com/cuda-downloads>
+    (older versions: <https://developer.nvidia.com/cuda-toolkit-archive>).
+3.  Run the installer. The Express installation is fine; in a Custom
+    installation, the CUDA runtime libraries are the part that is needed.
+4.  Restart Micro-Manager.
+
+The plugin finds cuFFT through the environment variable `CUDA_PATH`, which
+the installer sets (on Linux: `CUDA_HOME`, `CUDA_PATH` or
+`LD_LIBRARY_PATH`). To check, look in the Core Log after a reconstruction
+for a line like
+
+    QPI: using CUDA on 0: NVIDIA RTX A4000, cuFFT (cufft64_11)
+
+Without cuFFT, that line ends in "built-in FFT".
 
 ## Further reading
 
